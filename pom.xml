@@ -32,7 +32,7 @@
     <repository>
         <id>github</id>
         <name>GitHub Packages</name>
-        <url>https://maven.pkg.github.com/kanish0705/Maven_Project</url>
+        <url>https://github.com/kanish0705/Maven_Project.git</url>
     </repository>
 </distributionManagement>
 
