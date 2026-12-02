@@ -30,9 +30,9 @@
 
   <distributionManagement>
     <repository>
-        <id>github</id>
-        <name>GitHub Packages</name>
-        <url>https://github.com/kanish0705/Maven_Project.git</url>
+        <id>remote</id>
+        <name>remote-repo</name>
+        <url>C:\Users\DINESH KUMAR\OneDrive\Desktop\remote-repo</url>
     </repository>
 </distributionManagement>
 
