@@ -32,7 +32,7 @@
     <repository>
         <id>remote</id>
         <name>remote-repo</name>
-        <url>C:\Users\DINESH KUMAR\OneDrive\Desktop\remote-repo</url>
+        <url>/home/ubuntu/remote-repo</url>
     </repository>
 </distributionManagement>
 
