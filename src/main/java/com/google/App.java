@@ -8,5 +8,6 @@ public class App {
         System.out.println("Hello from Jenkins");
         System.out.println("Triggering job using build periodically");
         System.out.println("configuring the job using pipeline");
+        System.out.println("configuring pipeline in the linux");
     }
 }
